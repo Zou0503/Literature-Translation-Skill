@@ -1,0 +1,2 @@
+TODO-提交前替换为GitHub公开链接：https://github.com/<你的账号>/<仓库>/tree/main/literature-translation
+SKILL.md
