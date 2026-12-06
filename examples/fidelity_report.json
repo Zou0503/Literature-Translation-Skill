@@ -1,0 +1,487 @@
+{
+  "summary": {
+    "n_paragraphs": 8,
+    "n_flagged": 2,
+    "flagged_ids": [
+      "P-005",
+      "P-007"
+    ]
+  },
+  "results": [
+    {
+      "id": "P-001",
+      "checks": {
+        "numbers": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "units": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "negation": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": false,
+      "differences": [],
+      "notes": []
+    },
+    {
+      "id": "P-002",
+      "checks": {
+        "numbers": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "units": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "negation": {
+          "source_count": 1,
+          "translation_count": 2,
+          "match": true,
+          "note": "否定标记数量不同（原文 1 处 / 译文 2 处），请人工复核"
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": false,
+      "differences": [],
+      "notes": [
+        "否定标记数量不同（原文 1 处 / 译文 2 处），请人工复核"
+      ]
+    },
+    {
+      "id": "P-003",
+      "checks": {
+        "numbers": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "units": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "negation": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": false,
+      "differences": [],
+      "notes": []
+    },
+    {
+      "id": "P-004",
+      "checks": {
+        "numbers": {
+          "source": [
+            "1",
+            "2"
+          ],
+          "translation": [
+            "1",
+            "2"
+          ],
+          "match": true
+        },
+        "units": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "negation": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [
+              "[1]",
+              "[2]"
+            ],
+            "translation": [
+              "[1]",
+              "[2]"
+            ],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": false,
+      "differences": [],
+      "notes": []
+    },
+    {
+      "id": "P-005",
+      "checks": {
+        "numbers": {
+          "source": [
+            "14",
+            "3"
+          ],
+          "translation": [
+            "14",
+            "3"
+          ],
+          "match": true
+        },
+        "units": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "negation": {
+          "source_count": 0,
+          "translation_count": 1,
+          "match": false
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [
+              "[3]"
+            ],
+            "translation": [
+              "[3]"
+            ],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": true,
+      "differences": [
+        "译文多出原文没有的否定: 译文含 1 处否定标记"
+      ],
+      "notes": []
+    },
+    {
+      "id": "P-006",
+      "checks": {
+        "numbers": {
+          "source": [
+            "000",
+            "1",
+            "150",
+            "256",
+            "35-16"
+          ],
+          "translation": [
+            "000",
+            "1",
+            "150",
+            "256",
+            "35-16"
+          ],
+          "match": true
+        },
+        "units": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "negation": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 1,
+            "translation_count": 1,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": false,
+      "differences": [],
+      "notes": []
+    },
+    {
+      "id": "P-007",
+      "checks": {
+        "numbers": {
+          "source": [
+            "11",
+            "128",
+            "2",
+            "30"
+          ],
+          "translation": [
+            "11",
+            "128",
+            "2",
+            "30"
+          ],
+          "match": true
+        },
+        "units": {
+          "source": [],
+          "translation": [],
+          "match": true
+        },
+        "negation": {
+          "source_count": 0,
+          "translation_count": 1,
+          "match": false
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [
+              "[30]"
+            ],
+            "translation": [
+              "[30]"
+            ],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 1,
+            "translation_count": 1,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": true,
+      "differences": [
+        "译文多出原文没有的否定: 译文含 1 处否定标记"
+      ],
+      "notes": []
+    },
+    {
+      "id": "P-008",
+      "checks": {
+        "numbers": {
+          "source": [
+            "1274",
+            "14",
+            "15",
+            "2404",
+            "3",
+            "32",
+            "5"
+          ],
+          "translation": [
+            "1274",
+            "14",
+            "15",
+            "2404",
+            "3",
+            "32",
+            "5"
+          ],
+          "match": true
+        },
+        "units": {
+          "source": [
+            "Hz"
+          ],
+          "translation": [
+            "Hz"
+          ],
+          "match": true
+        },
+        "negation": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "qualifiers": {
+          "source_count": 0,
+          "translation_count": 0,
+          "match": true
+        },
+        "references": {
+          "citations": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "equation_numbers": {
+            "source": [],
+            "translation": [],
+            "match": true
+          },
+          "figure_refs": {
+            "source_count": 1,
+            "translation_count": 1,
+            "match": true
+          },
+          "table_refs": {
+            "source_count": 0,
+            "translation_count": 0,
+            "match": true
+          }
+        }
+      },
+      "needs_human_review": false,
+      "differences": [],
+      "notes": []
+    }
+  ]
+}

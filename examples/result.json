@@ -1,0 +1,19 @@
+{
+  "case_id": "1_Stefanie Dencks_2025_Super-Resolution_Ultrasound_From_Data_Acquisition_and_Motion_Correction_to_Localization_Tracking_and_Evaluation.pdf",
+  "status": "部分完成",
+  "status_reason": "按'明确段落区间'执行：标题、摘要、索引词、第 I 节引言前两段、图 1–3 图注；正文其余章节、图 4 及以后图注、表格、公式未译",
+  "scope": "P-001–P-008：标题、摘要、索引词、引言段 1–2、Fig. 1–3 图注（第 1–4 页）",
+  "outputs": {
+    "glossary": "glossary.json",
+    "alignment_text": "bilingual_alignment.md",
+    "records": "bilingual_records.json",
+    "fidelity_report": "fidelity_report.json"
+  },
+  "sources": "段号 P-001–P-008 对应第 1–4 页；每段 records 内含 pages 与原文全文，可逐段指回",
+  "uncertainty": [
+    "术语 pending 2 条：tracking（跟踪/追踪）、resolution（分辨率/分辨力），裁决前全篇用锁定译名",
+    "自检标记 2 段：P-005（'无法比拟'为 unparalleled 的显性译出）、P-007（'不同视图'中'不'为误报噪声），均建议人工裁决为可接受",
+    "未译项：第 II–IX 节正文、Fig. 4–15 图注、表格、公式（含 Lambert w-function 处）；原因：本次运行为定义区间测试",
+    "提取层已知缺陷：第 1 页栏内脚注与正文交错、首字母下沉（MICROVASCULAR→M+ICROVASCULAR）已由人工在定稿阶段还原"
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "source_file": "1_Stefanie Dencks_2025_Super-Resolution_Ultrasound_From_Data_Acquisition_and_Motion_Correction_to_Localization_Tracking_and_Evaluation.pdf",
+  "created_at": "2026-12-06T10:34:42.849784+00:00",
+  "extraction_scope": [
+    "title",
+    "abstract",
+    "body",
+    "captions"
+  ],
+  "terms": [
+    {
+      "term": "super-resolution ultrasound (SRUS)",
+      "zh": "超分辨超声（SRUS）",
+      "source_locations": [
+        "title",
+        "abstract",
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "ultrasound localization microscopy (ULM)",
+      "zh": "超声定位显微成像（ULM）",
+      "source_locations": [
+        "abstract",
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "microbubble (MB)",
+      "zh": "微泡（MB）",
+      "source_locations": [
+        "abstract",
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "contrast-enhanced ultrasound (CEUS)",
+      "zh": "造影增强超声（CEUS）",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "contrast agent",
+      "zh": "造影剂",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "microvasculature",
+      "zh": "微血管系统",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "data acquisition",
+      "zh": "数据采集",
+      "source_locations": [
+        "title",
+        "abstract",
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "clutter removal",
+      "zh": "杂波抑制",
+      "source_locations": [
+        "abstract",
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "clutter filtering",
+      "zh": "杂波滤波",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "motion correction",
+      "zh": "运动校正",
+      "source_locations": [
+        "title",
+        "abstract",
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "localization",
+      "zh": "定位",
+      "source_locations": [
+        "title",
+        "abstract",
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "tracking",
+      "zh": "跟踪",
+      "source_locations": [
+        "title",
+        "abstract",
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "diffraction limit",
+      "zh": "衍射极限",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "frame rate",
+      "zh": "帧率",
+      "source_locations": [
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "in vivo",
+      "zh": "在体",
+      "source_locations": [
+        "abstract",
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "in vitro",
+      "zh": "离体",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "ground truth",
+      "zh": "真值",
+      "source_locations": [
+        "abstract",
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "benchmarking",
+      "zh": "基准评估",
+      "source_locations": [
+        "abstract",
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "state of the art",
+      "zh": "研究前沿",
+      "source_locations": [
+        "abstract"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "phantom",
+      "zh": "体模",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "transducer",
+      "zh": "换能器",
+      "source_locations": [
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "plane wave",
+      "zh": "平面波",
+      "source_locations": [
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "beamforming",
+      "zh": "波束形成",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "row–column array",
+      "zh": "行-列阵列",
+      "source_locations": [
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "matrix array",
+      "zh": "矩阵阵列",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "point spread function",
+      "zh": "点扩散函数",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "singular value decomposition (SVD)",
+      "zh": "奇异值分解（SVD）",
+      "source_locations": [
+        "body",
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "super-resolved velocity mapping",
+      "zh": "超分辨速度成像",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "image biomarker",
+      "zh": "影像生物标志物",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "resolution",
+      "zh": "分辨率",
+      "source_locations": [
+        "abstract",
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "phase change contrast agent",
+      "zh": "相变造影剂",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "Kalman filtering",
+      "zh": "卡尔曼滤波",
+      "source_locations": [
+        "caption"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "deep learning",
+      "zh": "深度学习",
+      "source_locations": [
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    },
+    {
+      "term": "evaluation",
+      "zh": "评估",
+      "source_locations": [
+        "title",
+        "abstract",
+        "body"
+      ],
+      "status": "locked",
+      "note": ""
+    }
+  ],
+  "pending": [
+    {
+      "term": "tracking",
+      "locked_zh": "跟踪",
+      "variant_zh": "追踪",
+      "location": "摘要、图 3 图注",
+      "note": "两译名均为超声/医学影像领域通行用法，待人工裁决后全篇统一"
+    },
+    {
+      "term": "resolution",
+      "locked_zh": "分辨率",
+      "variant_zh": "分辨力",
+      "location": "摘要",
+      "note": "计量学规范多用'分辨力'，影像文献惯用'分辨率'，待按目标期刊裁决"
+    }
+  ]
+}

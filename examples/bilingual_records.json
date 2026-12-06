@@ -1,0 +1,224 @@
+{
+  "paragraphs": [
+    {
+      "id": "P-001",
+      "pages": [
+        1
+      ],
+      "source": "Super-Resolution Ultrasound: From Data Acquisition and Motion Correction to Localization, Tracking, and Evaluation",
+      "translation": "超分辨超声：从数据采集与运动校正到定位、跟踪与评估",
+      "glossary_terms_used": [
+        "super-resolution ultrasound (SRUS)",
+        "data acquisition",
+        "motion correction",
+        "localization",
+        "tracking",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "P-002",
+      "pages": [
+        1
+      ],
+      "source": "Abstract—Super-resolution ultrasound (SRUS) imaging through localizing and tracking microbubbles (MBs), also known as ultrasound localization microscopy (ULM), has achieved unprecedented resolution in deep tissue in vivo. In this review, we will focus on the key technical steps of ULM, including data acquisition and tissue clutter removal, motion correction, localization, tracking, and final image visualization, as well as offering the authors' perspectives of the techniques. In each of the technical steps, we review what has been done and the state of the art and describe the key factors and parameters that influence each step, existing issues, and considerations when choosing the parameters. Finally, methods for evaluation of ULM image quality with or without ground truth are also reviewed.",
+      "translation": "摘要——通过定位与跟踪微泡（MB）实现的超分辨超声（SRUS）成像，亦称超声定位显微成像（ULM），已在深部组织在体成像中取得前所未有的分辨率。本综述聚焦 ULM 的关键技术步骤，包括数据采集与组织杂波抑制、运动校正、定位、跟踪以及最终的图像可视化，并给出作者对这些技术的观点。对每一个技术步骤，我们回顾已有工作与研究前沿，阐述影响各步骤的关键因素与参数、现存问题，以及选择参数时的考量。最后，还综述了在有或无真值条件下评估 ULM 图像质量的方法。",
+      "glossary_terms_used": [
+        "super-resolution ultrasound (SRUS)",
+        "ultrasound localization microscopy (ULM)",
+        "microbubble (MB)",
+        "data acquisition",
+        "clutter removal",
+        "motion correction",
+        "localization",
+        "tracking",
+        "state of the art",
+        "ground truth",
+        "evaluation",
+        "resolution",
+        "in vivo"
+      ]
+    },
+    {
+      "id": "P-003",
+      "pages": [
+        1
+      ],
+      "source": "Index Terms— Benchmarking, clutter removal, data acquisition, localization, microbubble (MB) contrast agents, motion correction, super-resolution ultrasound (SRUS), tracking, ultrasound localization microscopy (ULM).",
+      "translation": "索引词——基准评估，杂波抑制，数据采集，定位，微泡（MB）造影剂，运动校正，超分辨超声（SRUS），跟踪，超声定位显微成像（ULM）。",
+      "glossary_terms_used": [
+        "benchmarking",
+        "clutter removal",
+        "data acquisition",
+        "localization",
+        "microbubble (MB)",
+        "contrast agent",
+        "motion correction",
+        "super-resolution ultrasound (SRUS)",
+        "tracking",
+        "ultrasound localization microscopy (ULM)"
+      ]
+    },
+    {
+      "id": "P-004",
+      "pages": [
+        1
+      ],
+      "source": "Microvascular structure and flow are closely linked to tissue function. Since many pathological conditions, including cancer, diabetes, and cardiovascular disease, affect tissue microvasculature, the ability to visualize microvascular structure and flow in vivo is highly valuable clinically and in biological research. However, direct visualization of the microvasculature is challenging for existing modalities. Contrast-enhanced ultrasound (CEUS) with microbubble (MB) has enabled imaging of microvasculature in unprecedented sensitivity in vivo [1], [2]. However, the spatial resolution achievable has been subject to the wave diffraction limit.",
+      "translation": "微血管结构与血流和组织功能密切相关。由于包括癌症、糖尿病和心血管疾病在内的许多病理状态都会影响组织微血管系统，在体可视化微血管结构与血流的能力在临床和生物学研究中具有重要价值。然而，现有成像模态难以直接显示微血管系统。基于微泡（MB）的造影增强超声（CEUS）已在体实现了灵敏度空前的微血管系统成像 [1]、[2]，但其可达空间分辨率一直受限于波的衍射极限。",
+      "glossary_terms_used": [
+        "microvasculature",
+        "in vivo",
+        "contrast-enhanced ultrasound (CEUS)",
+        "microbubble (MB)",
+        "resolution",
+        "diffraction limit"
+      ]
+    },
+    {
+      "id": "P-005",
+      "pages": [
+        1
+      ],
+      "source": "Super-resolution ultrasound (SRUS) through localizing and tracking individual MBs, also known as ultrasound localization microscopy (ULM), has been developed over the past 14 years. ULM can break the classical wave diffraction limit, achieving resolution beyond half a wavelength in deep tissue in vivo imaging, unparalleled by other imaging modalities [3]. This technique could allow us to have a greater understanding of physiological and pathological processes and offer valuable image biomarkers.",
+      "translation": "通过定位与跟踪单个微泡（MB）实现的超分辨超声（SRUS），亦称超声定位显微成像（ULM），已发展了 14 年。ULM 能够突破经典波动衍射极限，在在体深部组织成像中达到优于半波长的分辨率，这是其他成像模态无法比拟的 [3]。该技术有望加深我们对生理与病理过程的理解，并提供有价值的影像生物标志物。",
+      "glossary_terms_used": [
+        "super-resolution ultrasound (SRUS)",
+        "ultrasound localization microscopy (ULM)",
+        "microbubble (MB)",
+        "diffraction limit",
+        "resolution",
+        "in vivo",
+        "image biomarker"
+      ]
+    },
+    {
+      "id": "P-006",
+      "pages": [
+        2
+      ],
+      "source": "Fig. 1. Preclinical ULM image of a mouse's brain based on 150 000 plane wave compound images acquired with an L35-16vX transducer on a Vantage 256 system. The main processing steps for ULM image generation were SVD filtering, MB localization with the center of mass, and tracking with the Kuhn–Munkres algorithm. Image provided by the group of Prof. Pengfei Song. All procedures conducted were approved by the Institutional Animal Care and Use Committee (IACUC) at the University of Illinois Urbana–Champaign.",
+      "translation": "图 1. 基于 L35-16vX 换能器在 Vantage 256 系统上采集的 150 000 幅平面波复合图像得到的临床前小鼠脑部 ULM 图像。ULM 图像生成的主要处理步骤为 SVD 滤波、基于质心的 MB 定位以及基于 Kuhn–Munkres 算法的跟踪。图像由 Pengfei Song 教授课题组提供。所有实验程序均经伊利诺伊大学厄巴纳-香槟分校机构动物护理与使用委员会（IACUC）批准。",
+      "glossary_terms_used": [
+        "ultrasound localization microscopy (ULM)",
+        "plane wave",
+        "transducer",
+        "singular value decomposition (SVD)",
+        "localization",
+        "tracking"
+      ]
+    },
+    {
+      "id": "P-007",
+      "pages": [
+        3
+      ],
+      "source": "Fig. 2. Three-dimensional preclinical transcutaneous ULM image of a rabbit's kidney. (a) and (b) Two separate views. Images were generated using a 128 + 128 row–column array and 11 + 11 steered plane waves. Row–column specific frame multiply-and-sum and acoustic subaperture rolling reconstruction were applied. SVD was used to isolate the MBs, an automatic thresholding and feature exclusion technique was used for localization, and Kalman filtering was used to track the MBs. Image reproduced with permission of the original authors [30].",
+      "translation": "图 2. 临床前经皮兔肾三维 ULM 图像。（a）与（b）为两个不同视图。图像采用 128 + 128 行-列阵列和 11 + 11 个偏转平面波生成，并应用了行-列特定的帧乘加与声学子孔径滚动重建。采用 SVD 分离 MB，采用自动阈值化与特征排除技术进行定位，采用卡尔曼滤波跟踪 MB。图像经原作者许可转载 [30]。",
+      "glossary_terms_used": [
+        "ultrasound localization microscopy (ULM)",
+        "row–column array",
+        "plane wave",
+        "singular value decomposition (SVD)",
+        "localization",
+        "Kalman filtering",
+        "tracking"
+      ]
+    },
+    {
+      "id": "P-008",
+      "pages": [
+        4
+      ],
+      "source": "Fig. 3. (a) and (c) Healthy and (b) and (d) metastatic human lymph node imaged with a 14L5 transducer on a Siemens Acuson Sequoia system. The top row shows B-mode and the bottom row shows the corresponding ULM images. The ULM reconstruction in (c) is based on 1274 frames with a frame rate of 32 Hz and in (d) on 2404 frames with a frame rate of 15 Hz. The main processing steps were motion correction with the function imregdemons.m of MATLAB, fore-background separation with a temporal rank order filter, MB localization with the Gaussian fit, and tracking with the MCMCDA. Images provided with permission, with special thanks to Dr. Dr. Sproll and Dr. Dr. Lommen (Clinic for Oral and Maxillofacial Plastic Surgery, Düsseldorf University Hospital). ULM processing by the group of Georg Schmitz. The ultrasound images were recorded and processed with ethics approval by the institutional review board of University Hospital Düsseldorf, Germany.",
+      "translation": "图 3.（a）、（c）健康与（b）、（d）转移性人淋巴结，采用 14L5 换能器在 Siemens Acuson Sequoia 系统上成像。上行为 B 模式图像，下行为对应的 ULM 图像。（c）的 ULM 重建基于 1274 帧、帧率 32 Hz，（d）基于 2404 帧、帧率 15 Hz。主要处理步骤为：采用 MATLAB 函数 imregdemons.m 进行运动校正，采用时间域秩次滤波器进行前景-背景分离，采用高斯拟合进行 MB 定位，采用 MCMCDA 进行跟踪。图像经许可提供，特别感谢 Sproll 博士与 Lommen 博士（杜塞尔多夫大学医院口腔与颌面整形外科）。ULM 处理由 Georg Schmitz 课题组完成。超声图像的录制与处理经德国杜塞尔多夫大学医院机构审查委员会伦理批准。",
+      "glossary_terms_used": [
+        "ultrasound localization microscopy (ULM)",
+        "transducer",
+        "frame rate",
+        "motion correction",
+        "localization",
+        "tracking"
+      ]
+    }
+  ],
+  "omitted_blocks": [
+    {
+      "text": "IEEE TRANSACTIONS ON ULTRASONICS, FERROELECTRICS, AND FREQUENCY CONTROL, VOL. 72, NO. 4, APRIL 2025",
+      "pages": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "reason": "奇数页刊名跑题"
+    },
+    {
+      "text": "DENCKS et al.: SUPER-RESOLUTION ULTRASOUND",
+      "pages": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "reason": "偶数页作者跑题"
+    },
+    {
+      "text": "Authorized licensed use limited to: Southeast University. Downloaded on August 19,2025 at 10:13:58 UTC from IEEE Xplore. Restrictions apply.",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "reason": "授权下载页脚"
+    },
+    {
+      "text": "1525-8955 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and similar technologies. Personal use is permitted, but republication/redistribution requires IEEE permission.",
+      "pages": [
+        1
+      ],
+      "reason": "版权声明行"
+    },
+    {
+      "text": "Digital Object Identifier 10.1109/TUFFC.2025.3543322",
+      "pages": [
+        1
+      ],
+      "reason": "DOI 行"
+    },
+    {
+      "text": "Received 2 December 2024; accepted 13 February 2025. … ( funding / ethics / affiliation footnote block )",
+      "pages": [
+        1
+      ],
+      "reason": "收稿日期、基金、伦理与作者单位脚注块，非正文段落；其中作者单位信息保留在原文 PDF 第 1 页"
+    }
+  ]
+}
